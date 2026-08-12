@@ -1,0 +1,9 @@
+node_modules/
+.playwright-mcp/
+.DS_Store
+*.log
+profile/*
+!profile/README.md
+.scoring/
+.scoring-smoke/
+research/
